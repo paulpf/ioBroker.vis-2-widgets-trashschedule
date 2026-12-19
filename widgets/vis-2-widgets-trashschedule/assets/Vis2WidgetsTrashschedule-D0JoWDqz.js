@@ -4,7 +4,7 @@ import{n as e,t}from"./_virtual_mf___mfe_internal__vis2WidgetsTrashschedule__mf_
 .trashschedule-item { position:relative; width:115px; margin:20px 0 0 20px; text-align:center; }
 .trashschedule-name { display:block; height:2.4em; overflow:hidden; font-weight:bold; line-height:1.2; overflow-wrap:anywhere; white-space:normal; }
 .trashschedule-bin { position:relative; box-sizing:border-box; width:115px; height:200px; margin:0 auto; background-repeat:no-repeat; background-position:center; background-size:auto 200px; }
-.trashschedule-days { position:absolute; z-index:1; top:50%; left:50%; width:50px; height:50px; border-radius:20px; background:#cccccc88; font-size:1.5em; font-weight:bold; line-height:50px; transform:translate(-50%,-50%); }
+.trashschedule-days { position:absolute; z-index:1; top:83.33%; left:50%; width:50px; height:50px; border-radius:20px; background:#cccccc88; font-size:1.5em; font-weight:bold; line-height:50px; transform:translate(-50%,-50%); }
 .trashschedule-date { display:block; font-size:.8em; }
 .trashschedule-glow .trashschedule-days { animation:trashschedule-glow 2s ease infinite; }
 .trashschedule-error { box-sizing:border-box; width:100%; padding:12px; color:#b71c1c; font:14px sans-serif; }

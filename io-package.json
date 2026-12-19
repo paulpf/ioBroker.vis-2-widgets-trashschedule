@@ -1,7 +1,7 @@
 {
     "common":  {
                    "name":  "vis-2-widgets-trashschedule",
-                   "version":  "2.0.1",
+                   "version":  "2.0.2",
                    "titleLang":  {
                                      "en":  "VIS 2 Trash Schedule Widgets",
                                      "de":  "VIS 2 Müllabfuhr-Widgets"
@@ -53,7 +53,11 @@
                                            "vis-2"
                                        ],
                    "news":  {
-                                "2.0.1":  {
+                                "2.0.2":  {
+                                              "en":  "Place remaining-days badge in the bottom third of the bin",
+                                              "de":  "Resttage-Anzeige im unteren Drittel des Mülleimers positioniert"
+                                          },
+                                 "2.0.1":  {
                                               "en":  "Center remaining-days badge vertically on the bin",
                                               "de":  "Resttage-Anzeige vertikal mittig am Mülleimer positioniert"
                                           },
