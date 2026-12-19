@@ -17,7 +17,7 @@ describe('vis-2-widgets-trashschedule', () => {
         this.timeout(60000);
         const widgets = await helper.palette.getListOfWidgets(null, 'vis-2-widgets-trashschedule');
         for (let w = 0; w < widgets.length; w++) {
-            const wid = await helper.palette.addWidget(null, widgets[w], true);
+            const wid = await helper.palette.addWidget(null, widgets[w], 60000);
             await helper.screenshot(null, `10_${widgets[w]}`);
             await helper.view.deleteWidget(null, wid);
         }

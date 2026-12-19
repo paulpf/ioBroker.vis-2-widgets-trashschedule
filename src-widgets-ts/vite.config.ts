@@ -1,4 +1,5 @@
 import react from '@vitejs/plugin-react';
+import commonjs from 'vite-plugin-commonjs';
 import { federation } from '@module-federation/vite';
 import { moduleFederationShared } from '@iobroker/types-vis-2/modulefederation.vis.config';
 import { readFileSync } from 'node:fs';
@@ -19,6 +20,7 @@ const config = {
             dts: false,
         }),
         react(),
+        commonjs(),
     ],
     server: {
         port: 3000,
@@ -35,6 +37,11 @@ const config = {
         },
     },
     base: './',
+    resolve: {
+        tsconfigPaths: true,
+        // Same set as the shared modules above: the fallback copies inside the bundle must be unique too
+        dedupe: ['react', 'react-dom'],
+    },
     build: {
         target: 'chrome89',
         outDir: './build',

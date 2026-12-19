@@ -2,6 +2,12 @@
 
 Native VIS 2 widget for displaying the JSON output of `ioBroker.trashschedule`.
 
+Requires vis-2 >= 2.20.0 (React 19).
+
+### **WORK IN PROGRESS**
+
+* (paulpf) Migrated to React 19 and vis-2 2.20.x; rebuilt the widget bundle with the current module-federation setup so the set loads again in vis-2 2.20.
+
 ## Usage
 
 1. Install and configure `ioBroker.trashschedule`.

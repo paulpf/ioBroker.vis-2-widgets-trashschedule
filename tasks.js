@@ -92,10 +92,8 @@ function tsClean() {
 }
 
 function tsCopyAllFiles() {
-    copyFiles([`${SRC_TS}build/customWidgets.js`], `widgets/${adapterName}`);
-    copyFiles([`${SRC_TS}build/icon-set.json`], `widgets/${adapterName}`);
-    copyFiles([`${SRC_TS}build/assets/*.*`], `widgets/${adapterName}/assets`);
-    copyFiles([`${SRC_TS}build/img/*`], `widgets/${adapterName}/img`);
+    // The mf-manifest.json is required by vis-2 2.20 to load the widget set
+    copyFiles([`${SRC_TS}build/**/*`, `!${SRC_TS}build/index.html`], `widgets/${adapterName}`);
 }
 
 if (process.argv.includes('--typescript') || process.argv.length === 2) {
@@ -107,7 +105,7 @@ if (process.argv.includes('--typescript') || process.argv.length === 2) {
         npmPromise = npmInstall(src_ts);
     }
     npmPromise
-        .then(() => buildReact(src_ts, { rootDir: __dirname, vite: true }))
+        .then(() => buildReact(src_ts, { rootDir: __dirname, vite: true, tsc: true }))
         .then(() => tsCopyAllFiles())
         .catch(e => console.error(`Cannot build: ${e}`));
 }
