@@ -1,7 +1,7 @@
 {
     "common":  {
                    "name":  "vis-2-widgets-trashschedule",
-                   "version":  "1.0.7",
+                   "version":  "2.0.0",
                    "titleLang":  {
                                      "en":  "VIS 2 Trash Schedule Widgets",
                                      "de":  "VIS 2 Müllabfuhr-Widgets"
@@ -53,6 +53,10 @@
                                            "vis-2"
                                        ],
                    "news":  {
+                                "2.0.0":  {
+                                              "en":  "Migrated to React 19 and vis-2 2.20; requires vis-2 >= 2.20.0",
+                                              "de":  "Auf React 19 und vis-2 2.20 migriert; benötigt vis-2 >= 2.20.0"
+                                          },
                                 "1.0.7":  {
                                               "en":  "Show long names on two lines and improve remaining-days placement",
                                               "de":  "Lange Namen zweizeilig anzeigen und Resttage besser positionieren"
